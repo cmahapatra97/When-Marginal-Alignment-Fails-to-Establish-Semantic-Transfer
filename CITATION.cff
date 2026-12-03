@@ -1,15 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this code, cite the manuscript and the archived software release."
-title: "When marginal EEG alignment is not enough: code and frozen results for a three-layer semantic-transfer audit"
-type: software
+title: "When Marginal EEG Alignment Is Not Enough: A Three-Layer Semantic-Transfer Audit for Adaptive Human-Robot Interaction"
+
 authors:
   - family-names: Mahapatra
     given-names: Chitaranjan
-version: 1.0.0
-date-released: 2026-12-03
-license: MIT
-repository-code: "https://github.com/REPLACE-WITH-REPOSITORY"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.REPLACE-WITH-RECORD"
-    description: "Replace after creating the Zenodo release."
+
+doi: 10.5281/zenodo.24784390
+
+repository-code: https://github.com/cmahapatra97/When-Marginal-Alignment-Fails-to-Establish-Semantic-Transfer
