@@ -1,0 +1,14 @@
+{
+  "analysis": "offline HRI safety audit from frozen cross-dataset predictions",
+  "seed": 42,
+  "participant_bootstrap_draws": 10000,
+  "models": [
+    "Bandpower | source-only",
+    "Bandpower | CORAL",
+    "Riemannian | source-only",
+    "Riemannian | CORAL"
+  ],
+  "n_subjects": 36,
+  "windows_per_model": 2160,
+  "note": "No robot trial was performed; target conditions are action-policy proxies."
+}
